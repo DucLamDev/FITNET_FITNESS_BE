@@ -5,6 +5,7 @@ import connectDB from './config/database.js';
 import memberRoutes from './routes/memberRoutes.js';
 import contactRoutes from './routes/contactRoutes.js';
 import authRoutes from './routes/authRoutes.js';
+import aiAdvisorRoutes from './routes/aiAdvisorRoutes.js';
 
 dotenv.config();
 
@@ -26,6 +27,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use('/api/members', memberRoutes);
 app.use('/api/contact', contactRoutes);
 app.use('/api/auth', authRoutes);
+app.use('/api/ai-advisor', aiAdvisorRoutes);
 
 // Health check
 app.get('/api/health', (req, res) => {
